@@ -20,6 +20,6 @@ outputs:
   slack-user-id:
     description: "'<@UUABCDEFG>,<@UuOPQRSTU>' -> Slack User ID or IDs that will be returned."
 runs:
-  using: 'node20'
+  using: 'node24'
   main: 'dist/index.js'
 
